@@ -47,13 +47,13 @@ Affichage avec scores de similarité
 ```bash
 # Cloner le projet
 git clone https://github.com/issrafguir/rag-semantic-chatbot.git
-cd rag-semantic-chatbot
+cd CHATBOT-RAG
 
 # Installer les dépendances
 pip install google-generativeai psycopg[binary]
 
 # Lancer le système
-python RAG_SEMANTIQUE_100PC_PARFAIT.py
+python prototype.py
 ```
 
 ## 🚀 Fonctionnalités
@@ -87,4 +87,5 @@ python RAG_SEMANTIQUE_100PC_PARFAIT.py
 - [ ] API REST
 
 ---
+
 
